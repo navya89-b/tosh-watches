@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartier Santos de Cartier 1904 | Tosh Watches</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800;900&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background: linear-gradient(135deg, #000814 0%, #001D3D 50%, #000814 100%);
+            color: #FFFEF7;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: #CDA434;
+            text-decoration: none;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: #F4D03F;
+            transform: translateX(-5px);
+        }
+
+        .product-detail {
+            background: linear-gradient(135deg, rgba(0, 29, 61, 0.8) 0%, rgba(0, 8, 20, 0.95) 100%);
+            border: 2px solid rgba(205, 164, 52, 0.4);
+            border-radius: 30px;
+            padding: 3rem;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.8);
+        }
+
+        .product-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid rgba(205, 164, 52, 0.3);
+        }
+
+        .product-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #CDA434, #F4D03F);
+            color: #000814;
+            padding: 0.5rem 1.5rem;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        .product-name {
+            font-family: 'Cinzel', serif;
+            font-size: 3rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, #F4D03F, #CDA434, #FFFEF7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+            letter-spacing: 3px;
+        }
+
+        .product-model {
+            font-size: 1.2rem;
+            color: #E8E8E8;
+            letter-spacing: 2px;
+            margin-bottom: 2rem;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .product-image-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle, rgba(205, 164, 52, 0.1) 0%, transparent 70%);
+            border-radius: 20px;
+            padding: 2rem;
+        }
+
+        .product-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 15px 50px rgba(205, 164, 52, 0.3);
+        }
+
+        .product-info-section h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            color: #CDA434;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .product-description {
+            color: #E8E8E8;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+
+        .product-price {
+            font-family: 'Cinzel', serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #F4D03F, #CDA434);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 2rem;
+        }
+
+        .features-section {
+            margin-bottom: 3rem;
+        }
+
+        .features-list {
+            list-style: none;
+            margin-top: 1.5rem;
+        }
+
+        .features-list li {
+            color: #E8E8E8;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            padding-left: 2rem;
+            position: relative;
+        }
+
+        .features-list li::before {
+            content: '◆';
+            position: absolute;
+            left: 0;
+            color: #CDA434;
+            font-size: 1.3rem;
+        }
+
+        .specs-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .spec-item {
+            background: rgba(205, 164, 52, 0.05);
+            border: 1px solid rgba(205, 164, 52, 0.2);
+            border-radius: 10px;
+            padding: 1.5rem;
+        }
+
+        .spec-label {
+            color: #CDA434;
+            font-weight: 700;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .spec-value {
+            color: #FFFEF7;
+            font-size: 1.1rem;
+        }
+
+        .buy-button {
+            display: inline-block;
+            width: 100%;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, #CDA434, #F4D03F);
+            color: #000814;
+            border: none;
+            border-radius: 50px;
+            font-family: 'Cinzel', serif;
+            font-size: 1.2rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-decoration: none;
+            text-align: center;
+            transition: all 0.4s ease;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(205, 164, 52, 0.4);
+            margin-top: 2rem;
+        }
+
+        .buy-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(205, 164, 52, 0.6);
+        }
+
+        @media (max-width: 768px) {
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .specs-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .product-name {
+                font-size: 2rem;
+            }
+
+            .container {
+                padding: 2rem 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Back to Collection</a>
+
+        <div class="product-detail">
+            <div class="product-header">
+                <span class="product-badge">Elegance</span>
+                <h1 class="product-name">Santos de Cartier</h1>
+                <p class="product-model">Reference: 1904</p>
+            </div>
+
+            <div class="product-grid">
+                <div class="product-image-section">
+                    <img src="cartier.jpg" alt="Cartier Santos de Cartier" class="product-image">
+                </div>
+
+                <div class="product-info-section">
+                    <h2>About This Watch</h2>
+                    <p class="product-description">
+                        The world's first pilot's watch. Square case with rounded corners, exposed screws, and QuickSwitch interchangeable strap system. Created in 1904 for aviator Alberto Santos-Dumont, this watch represents aviation elegance redefined.
+                    </p>
+
+                    <div class="product-price">$7,750</div>
+
+                    <div class="features-section">
+                        <h2>Key Features</h2>
+                        <ul class="features-list">
+                            <li>World's first pilot's watch design</li>
+                            <li>Square case with rounded corners</li>
+                            <li>Exposed screws on bezel</li>
+                            <li>QuickSwitch interchangeable strap system</li>
+                            <li>Automatic movement</li>
+                            <li>Sapphire crystal with anti-reflective coating</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features-section">
+                <h2>Technical Specifications</h2>
+                <div class="specs-grid">
+                    <div class="spec-item">
+                        <div class="spec-label">Case Material</div>
+                        <div class="spec-value">Stainless Steel</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">Case Dimensions</div>
+                        <div class="spec-value">39.8mm x 47.5mm</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">Movement</div>
+                        <div class="spec-value">Automatic, Manufacture</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">Case Thickness</div>
+                        <div class="spec-value">9.08mm</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">Water Resistance</div>
+                        <div class="spec-value">100 meters / 330 feet</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">Bracelet</div>
+                        <div class="spec-value">Steel with QuickSwitch</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">Crystal</div>
+                        <div class="spec-value">Sapphire, anti-reflective</div>
+                    </div>
+                    <div class="spec-item">
+                        <div class="spec-label">Dial</div>
+                        <div class="spec-value">Silvered with Roman numerals</div>
+                    </div>
+                </div>
+            </div>
+
+          
+        </div>
+    </div>
+</body>
+</html>
